@@ -1,0 +1,17 @@
+fever
+cough
+sore_throat
+runny_nose
+sneezing
+headache
+body_pain
+fatigue
+nausea
+vomiting
+diarrhea
+stomach_pain
+itchy_eyes
+skin_rash
+burning_urination
+frequent_urination
+light_sensitivity

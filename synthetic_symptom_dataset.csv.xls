@@ -1,0 +1,1081 @@
+fever,cough,sore_throat,runny_nose,sneezing,headache,body_pain,fatigue,nausea,vomiting,diarrhea,stomach_pain,itchy_eyes,skin_rash,burning_urination,frequent_urination,light_sensitivity,label
+0,0,0,1,1,0,0,0,0,1,0,0,1,1,0,0,1,Allergy-like Pattern
+0,0,0,0,0,0,0,1,1,0,1,1,0,0,1,0,1,Migraine-like Pattern
+0,0,0,0,0,0,1,0,0,0,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,1,0,1,0,1,1,0,0,0,0,0,0,1,1,Migraine-like Pattern
+0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,1,Urinary Symptom Pattern
+0,0,0,0,0,1,1,1,0,0,0,0,0,0,1,0,1,Migraine-like Pattern
+1,0,1,0,0,0,0,0,1,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,Urinary Symptom Pattern
+0,0,0,1,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,0,0,0,0,1,1,0,1,0,0,0,1,0,1,Migraine-like Pattern
+0,0,0,0,0,1,0,1,1,1,0,0,0,0,0,0,1,Migraine-like Pattern
+0,1,1,1,1,0,0,0,0,0,0,1,0,0,0,0,0,Common Cold
+0,1,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,0,0,1,1,0,0,1,0,0,1,0,1,0,0,0,0,Allergy-like Pattern
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,Allergy-like Pattern
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,Urinary Symptom Pattern
+1,1,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,Stomach Infection-like Pattern
+0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,1,1,0,0,0,0,0,0,0,0,0,0,0,1,1,0,Common Cold
+1,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,0,0,1,1,0,0,0,0,0,0,1,1,1,0,0,0,Allergy-like Pattern
+0,0,0,0,1,0,0,0,0,0,1,0,1,1,0,0,0,Allergy-like Pattern
+1,0,0,0,0,1,0,0,0,0,0,0,0,0,1,1,0,Urinary Symptom Pattern
+1,0,0,0,0,0,1,1,1,0,1,1,1,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,1,0,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,1,0,0,0,0,1,0,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,0,0,1,0,1,1,0,0,0,0,1,0,0,1,Migraine-like Pattern
+0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,0,0,1,0,0,1,0,0,1,0,0,0,0,1,Migraine-like Pattern
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,1,0,0,0,1,0,1,0,0,0,0,1,0,0,0,0,Flu-like Illness
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,Urinary Symptom Pattern
+0,0,0,0,1,0,0,1,0,1,0,0,1,1,0,0,0,Allergy-like Pattern
+0,0,0,0,0,1,1,1,0,0,1,0,1,0,0,0,1,Migraine-like Pattern
+0,0,0,0,0,1,0,1,1,0,0,1,0,1,0,0,0,Migraine-like Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,1,0,0,0,0,0,0,1,0,1,1,0,0,0,1,0,Urinary Symptom Pattern
+0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,0,0,0,0,0,0,0,0,1,1,1,0,0,0,1,0,Stomach Infection-like Pattern
+0,0,0,0,0,1,0,1,1,0,1,0,0,0,0,0,0,Migraine-like Pattern
+1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,1,1,0,0,0,0,0,0,1,1,1,0,0,0,Allergy-like Pattern
+0,0,0,1,1,0,0,0,0,1,0,0,1,1,0,0,0,Allergy-like Pattern
+1,1,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,Flu-like Illness
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,Migraine-like Pattern
+1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,Urinary Symptom Pattern
+0,0,0,0,0,1,0,1,1,1,0,1,0,0,0,0,1,Migraine-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,1,0,0,Allergy-like Pattern
+1,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,0,1,1,0,1,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,0,0,0,1,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,0,0,0,0,0,0,1,1,0,1,1,0,0,0,1,1,Migraine-like Pattern
+0,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,1,0,0,0,0,0,1,0,1,0,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,Allergy-like Pattern
+0,0,0,1,0,0,0,0,0,0,1,0,1,1,0,0,0,Allergy-like Pattern
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,1,1,1,0,1,0,0,0,0,0,1,1,0,1,Migraine-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,1,Allergy-like Pattern
+0,1,1,1,1,0,1,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,Urinary Symptom Pattern
+1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,1,0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,1,1,1,0,0,0,1,0,0,0,0,0,0,0,1,0,Common Cold
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,1,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,1,1,0,1,0,0,0,1,0,1,1,0,0,0,Allergy-like Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,Urinary Symptom Pattern
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,1,0,Urinary Symptom Pattern
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,1,0,0,Allergy-like Pattern
+0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,0,0,1,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,Allergy-like Pattern
+0,1,1,0,1,0,0,1,1,0,0,1,0,0,1,0,0,Common Cold
+1,1,0,1,1,0,0,1,0,0,0,1,0,0,0,0,0,Common Cold
+0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,0,0,0,0,0,0,0,0,1,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,1,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,Flu-like Illness
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,1,0,0,Allergy-like Pattern
+0,1,1,1,1,0,1,0,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,0,0,1,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0,Migraine-like Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,Urinary Symptom Pattern
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,1,Common Cold
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,Urinary Symptom Pattern
+1,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,0,0,0,0,0,1,1,1,0,0,1,1,0,0,Stomach Infection-like Pattern
+1,1,1,0,0,1,1,0,0,0,1,0,0,0,0,0,0,Flu-like Illness
+1,1,0,0,1,1,0,1,1,0,0,0,0,0,0,0,0,Flu-like Illness
+1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,1,0,0,0,1,1,1,0,0,0,1,0,0,0,0,0,Flu-like Illness
+1,0,0,0,0,0,0,0,1,1,1,0,1,0,0,0,0,Stomach Infection-like Pattern
+1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,1,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,1,0,0,Allergy-like Pattern
+0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,0,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,0,1,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,Migraine-like Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,0,0,0,0,0,0,0,1,1,0,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,0,0,0,0,0,1,0,0,0,0,1,0,0,1,0,1,Urinary Symptom Pattern
+0,0,1,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,0,0,0,0,0,0,0,0,0,1,0,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,1,1,1,0,0,0,0,1,0,1,1,0,0,1,Allergy-like Pattern
+1,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,Common Cold
+0,1,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,Common Cold
+1,0,0,1,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,1,1,1,1,0,0,1,1,1,0,0,0,0,0,0,0,Common Cold
+0,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,0,0,0,0,0,0,0,1,1,1,0,0,1,0,0,0,Stomach Infection-like Pattern
+1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,0,0,0,0,1,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,Migraine-like Pattern
+0,0,0,1,0,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,1,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0,Flu-like Illness
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,0,1,0,0,1,0,0,0,1,0,0,0,0,0,Migraine-like Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,0,0,0,0,0,0,0,1,1,0,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,1,0,1,0,0,0,0,0,0,1,1,1,0,0,0,Allergy-like Pattern
+0,1,1,1,1,0,0,1,0,0,0,1,0,0,1,0,0,Common Cold
+0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,1,0,0,0,0,1,0,0,0,1,0,0,0,0,Allergy-like Pattern
+1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,1,0,0,0,0,0,1,0,0,1,Common Cold
+0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,0,0,0,0,1,1,0,0,0,1,0,0,0,1,Migraine-like Pattern
+0,0,0,1,1,0,0,0,1,1,0,0,0,0,0,0,1,Allergy-like Pattern
+1,1,0,0,0,1,1,1,0,0,0,1,0,0,0,1,0,Flu-like Illness
+1,1,0,0,1,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,1,1,1,1,0,0,0,0,0,0,0,0,1,0,0,0,Allergy-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,1,1,1,0,0,1,0,0,0,0,0,0,0,0,1,Common Cold
+1,1,0,1,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,Common Cold
+1,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,1,0,0,0,1,1,1,0,0,0,1,0,0,0,0,0,Flu-like Illness
+0,0,0,1,1,0,0,1,0,0,1,0,0,1,0,1,0,Allergy-like Pattern
+0,0,0,1,1,0,0,0,1,1,0,0,1,1,0,0,0,Allergy-like Pattern
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,0,0,1,0,1,1,0,0,0,0,1,0,0,0,Migraine-like Pattern
+1,0,1,0,0,0,1,1,0,1,0,0,0,0,0,1,0,Flu-like Illness
+1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,1,0,0,0,1,0,0,1,1,1,0,0,0,0,Allergy-like Pattern
+1,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,Urinary Symptom Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,1,Urinary Symptom Pattern
+0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,1,0,0,0,0,0,1,0,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,1,0,1,0,1,0,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,1,0,0,0,0,1,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,0,0,0,0,1,1,1,0,0,0,0,1,0,0,0,0,Flu-like Illness
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,1,0,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,1,0,0,0,0,0,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,1,0,0,0,1,1,1,0,0,1,0,0,0,0,0,0,Flu-like Illness
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,Stomach Infection-like Pattern
+1,0,1,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,0,0,0,0,0,0,1,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,1,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,0,0,0,0,0,0,1,0,0,0,1,0,0,1,0,0,Urinary Symptom Pattern
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,1,1,Migraine-like Pattern
+0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,0,0,1,0,1,0,0,1,1,0,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,0,1,0,0,0,0,0,0,1,0,1,0,0,0,0,1,Stomach Infection-like Pattern
+1,1,0,0,0,1,0,1,0,0,0,0,1,0,0,0,0,Flu-like Illness
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,1,0,Flu-like Illness
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,Stomach Infection-like Pattern
+0,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,1,0,0,1,0,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,1,0,Flu-like Illness
+1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,Urinary Symptom Pattern
+1,1,0,0,0,1,1,1,0,0,1,0,0,0,0,0,0,Flu-like Illness
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Migraine-like Pattern
+0,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,1,0,0,0,1,0,1,0,0,0,0,0,0,1,0,0,Flu-like Illness
+1,1,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,Common Cold
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,1,1,0,1,0,0,1,0,1,0,0,0,0,0,0,0,Common Cold
+1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,1,0,1,1,0,0,1,0,0,1,0,0,0,1,0,0,Common Cold
+0,0,0,1,0,1,0,1,1,0,0,1,0,1,0,0,0,Migraine-like Pattern
+0,0,0,0,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,0,1,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,1,0,0,0,1,0,1,0,0,0,0,1,0,1,0,0,Flu-like Illness
+1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,Urinary Symptom Pattern
+0,0,0,1,1,0,0,0,1,0,0,0,0,1,0,0,0,Allergy-like Pattern
+0,0,0,1,0,0,0,1,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,1,1,1,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,1,0,0,0,1,1,1,0,1,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,Flu-like Illness
+1,0,0,0,0,1,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,1,0,1,Migraine-like Pattern
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,Urinary Symptom Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,1,0,0,1,1,1,1,0,0,0,0,0,0,1,0,0,Flu-like Illness
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,Allergy-like Pattern
+1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Common Cold
+1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,0,1,0,0,0,0,1,0,0,1,1,0,0,0,Allergy-like Pattern
+0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,Stomach Infection-like Pattern
+0,1,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,1,0,0,0,1,1,1,0,0,0,0,1,0,0,0,0,Flu-like Illness
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,1,0,1,Migraine-like Pattern
+0,0,0,1,1,0,0,0,0,0,1,0,0,1,0,0,0,Allergy-like Pattern
+0,0,0,1,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,0,0,0,0,1,0,0,1,0,1,0,0,0,0,0,0,Stomach Infection-like Pattern
+0,1,1,1,0,0,0,1,0,0,1,0,1,0,0,0,1,Common Cold
+1,0,0,0,0,0,0,1,0,1,0,0,1,0,1,1,0,Urinary Symptom Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,1,0,1,1,0,Urinary Symptom Pattern
+1,0,0,0,0,1,0,0,1,1,0,0,1,0,1,0,1,Stomach Infection-like Pattern
+1,0,0,0,0,1,1,1,0,0,0,0,1,0,0,0,0,Flu-like Illness
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,1,0,0,0,1,1,1,0,0,0,0,0,0,1,Migraine-like Pattern
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,1,1,1,1,0,0,1,1,1,0,0,0,0,0,0,0,Common Cold
+1,1,1,0,0,1,0,1,0,0,0,0,0,0,0,1,0,Flu-like Illness
+0,0,0,1,1,0,0,0,0,1,0,0,1,1,0,0,0,Allergy-like Pattern
+1,1,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,Flu-like Illness
+1,0,0,0,0,0,1,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,0,0,1,0,1,1,0,0,1,0,0,0,0,1,Migraine-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,1,0,Allergy-like Pattern
+1,0,0,0,0,1,0,0,0,1,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,Migraine-like Pattern
+0,1,1,1,0,0,0,1,0,0,1,0,0,0,0,0,0,Common Cold
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,Urinary Symptom Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,Urinary Symptom Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,1,1,0,0,1,0,1,1,0,0,0,0,0,1,0,0,Flu-like Illness
+0,0,0,0,0,0,0,0,0,1,1,1,0,0,1,0,1,Stomach Infection-like Pattern
+1,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,1,0,1,0,0,0,0,1,0,1,1,0,0,0,Allergy-like Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,1,Urinary Symptom Pattern
+0,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,0,1,0,1,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,1,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,Flu-like Illness
+0,0,0,1,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,1,1,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Common Cold
+0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,1,0,1,1,1,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,1,0,0,0,0,1,1,1,0,0,0,0,0,1,1,0,Flu-like Illness
+1,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,0,1,0,1,0,0,0,0,0,0,1,0,1,0,0,0,Allergy-like Pattern
+1,0,0,0,1,0,1,0,0,1,0,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,1,1,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,1,0,1,0,0,1,1,0,0,0,0,1,0,0,0,Common Cold
+0,1,1,0,1,0,0,1,0,0,0,0,0,1,0,1,0,Common Cold
+0,0,0,1,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,1,1,0,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,0,0,0,0,0,0,0,0,1,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,1,0,Migraine-like Pattern
+1,0,0,0,0,0,1,0,0,0,0,0,0,1,1,1,0,Urinary Symptom Pattern
+1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,0,0,0,1,1,1,0,1,0,0,0,0,Stomach Infection-like Pattern
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,0,0,0,0,0,0,0,1,1,1,1,0,1,0,0,0,Stomach Infection-like Pattern
+0,1,0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,1,0,0,1,0,0,0,0,0,0,Common Cold
+1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,Flu-like Illness
+0,0,0,0,0,0,0,1,1,0,0,0,1,0,0,0,1,Migraine-like Pattern
+0,1,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,0,0,1,0,1,1,0,1,0,0,0,0,0,1,Migraine-like Pattern
+1,0,0,0,0,0,0,0,1,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,1,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,Flu-like Illness
+0,0,0,0,0,1,0,1,1,0,1,0,0,0,0,0,1,Migraine-like Pattern
+1,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,Allergy-like Pattern
+0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,0,0,1,0,1,1,0,0,1,0,0,0,0,0,Migraine-like Pattern
+0,0,0,1,1,0,1,0,0,0,0,0,1,0,0,1,0,Allergy-like Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,Migraine-like Pattern
+0,1,1,1,1,0,0,1,0,0,0,1,0,0,0,0,1,Common Cold
+1,1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,Urinary Symptom Pattern
+1,1,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,0,0,1,0,0,1,1,0,0,0,0,0,0,1,Migraine-like Pattern
+1,1,0,0,0,1,1,1,0,0,0,0,0,1,0,0,0,Flu-like Illness
+0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,Allergy-like Pattern
+0,1,1,1,1,0,0,1,0,0,1,0,0,0,0,0,0,Common Cold
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Allergy-like Pattern
+0,0,1,1,1,0,0,1,1,0,0,0,1,0,0,0,1,Common Cold
+0,0,0,0,0,1,0,1,0,0,0,1,0,0,0,1,1,Migraine-like Pattern
+1,0,0,1,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,1,0,0,0,1,1,1,0,0,0,1,0,0,0,0,0,Flu-like Illness
+1,0,0,1,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,1,0,0,1,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,0,0,1,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,1,Allergy-like Pattern
+0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,1,Urinary Symptom Pattern
+0,0,0,0,0,1,0,1,0,0,1,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,Allergy-like Pattern
+1,1,0,0,0,0,1,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,0,0,0,0,0,0,1,1,0,0,1,0,0,0,1,0,Urinary Symptom Pattern
+1,0,0,0,0,0,0,0,1,0,0,1,0,0,0,1,0,Stomach Infection-like Pattern
+1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,1,Allergy-like Pattern
+0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,Allergy-like Pattern
+1,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,1,Common Cold
+1,0,0,0,1,0,0,0,0,1,0,0,0,0,1,1,0,Urinary Symptom Pattern
+0,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,0,0,0,0,1,1,1,0,1,0,0,1,0,0,0,0,Flu-like Illness
+0,0,0,0,0,1,0,1,1,1,0,0,0,0,0,1,1,Migraine-like Pattern
+1,1,0,0,0,1,1,1,0,1,0,0,0,1,0,0,0,Flu-like Illness
+1,1,0,0,0,0,1,1,1,0,0,0,0,1,0,0,0,Flu-like Illness
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,Migraine-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,Allergy-like Pattern
+1,0,0,1,0,0,0,0,1,1,0,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,1,1,0,0,0,0,0,1,0,0,1,0,0,0,Allergy-like Pattern
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,Migraine-like Pattern
+1,0,0,0,0,0,0,0,1,1,0,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,Migraine-like Pattern
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1,Stomach Infection-like Pattern
+0,0,0,1,0,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,0,0,0,0,0,0,0,1,0,0,1,0,1,1,1,0,Urinary Symptom Pattern
+1,0,0,0,0,0,1,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,0,0,0,0,0,0,0,1,1,0,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,1,0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,0,0,0,0,1,1,1,0,1,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,1,0,0,Migraine-like Pattern
+1,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,0,0,0,0,1,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,1,0,1,1,0,0,1,0,0,0,0,1,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,Allergy-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,Allergy-like Pattern
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,Allergy-like Pattern
+0,1,1,1,1,0,0,1,0,1,0,0,1,0,0,0,0,Common Cold
+0,0,0,1,1,1,0,0,0,0,0,1,1,1,0,0,0,Allergy-like Pattern
+0,0,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,Common Cold
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,1,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,1,0,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,1,0,0,0,1,0,0,1,1,0,1,0,0,0,0,0,Migraine-like Pattern
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,1,1,1,0,1,1,0,0,0,0,0,0,1,0,Migraine-like Pattern
+0,0,0,0,0,1,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,0,0,1,0,0,0,0,0,0,0,1,1,0,0,0,0,Stomach Infection-like Pattern
+0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,1,1,0,0,0,1,0,0,0,1,0,0,0,0,Allergy-like Pattern
+1,0,0,1,1,1,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,0,0,1,0,0,0,0,0,1,0,1,1,1,0,0,0,Allergy-like Pattern
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,0,0,0,0,1,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,1,0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,Migraine-like Pattern
+0,0,1,0,0,0,0,1,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,0,0,0,1,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,1,1,Migraine-like Pattern
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,1,0,Common Cold
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,0,0,0,1,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,0,0,0,0,1,0,1,1,0,0,0,0,1,0,1,1,Migraine-like Pattern
+1,0,0,0,0,1,0,1,1,0,0,0,0,0,1,0,0,Migraine-like Pattern
+1,0,0,0,0,0,0,0,1,0,0,1,1,0,1,1,0,Urinary Symptom Pattern
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,Urinary Symptom Pattern
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,1,1,0,0,1,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,0,1,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,1,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,Flu-like Illness
+1,0,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0,Urinary Symptom Pattern
+1,0,0,0,1,1,0,0,1,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,Common Cold
+1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,0,0,1,0,0,1,1,0,0,0,0,0,1,0,Migraine-like Pattern
+1,1,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,Flu-like Illness
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,1,1,0,0,1,0,0,0,0,1,1,0,0,1,Allergy-like Pattern
+0,0,0,0,1,1,0,1,1,0,1,0,1,0,0,0,1,Migraine-like Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,Flu-like Illness
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,1,0,1,0,0,1,0,0,0,0,0,0,1,0,0,Common Cold
+0,1,1,1,1,0,0,1,1,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,1,0,0,0,1,0,1,0,0,0,0,1,0,0,0,1,Migraine-like Pattern
+1,0,0,1,0,0,0,0,1,1,0,0,0,1,0,1,0,Stomach Infection-like Pattern
+0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Allergy-like Pattern
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,1,1,1,1,1,0,1,0,0,0,0,0,1,0,0,0,Common Cold
+1,0,1,0,0,0,0,0,1,1,0,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,1,1,1,0,1,1,0,0,0,0,0,1,0,0,0,Common Cold
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,1,Common Cold
+0,1,0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,Allergy-like Pattern
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,1,0,0,Allergy-like Pattern
+1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,1,0,1,1,0,0,1,0,0,1,0,0,0,0,0,0,Common Cold
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,1,0,1,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,0,0,0,0,0,1,0,1,1,0,1,0,0,0,Stomach Infection-like Pattern
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,Common Cold
+1,0,1,0,1,0,0,1,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,0,0,1,0,1,1,1,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,1,1,0,0,0,1,1,0,0,0,0,1,0,0,0,0,Flu-like Illness
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,1,0,Migraine-like Pattern
+1,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,1,Allergy-like Pattern
+1,1,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,1,0,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,1,1,0,0,0,0,Allergy-like Pattern
+0,1,0,1,1,1,0,1,0,0,0,0,0,1,1,1,0,Common Cold
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Migraine-like Pattern
+1,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1,1,Stomach Infection-like Pattern
+1,0,0,0,1,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,1,1,0,0,0,0,1,0,0,1,1,0,0,1,Allergy-like Pattern
+1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,Allergy-like Pattern
+1,1,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,Flu-like Illness
+0,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,Allergy-like Pattern
+0,0,0,1,0,0,0,0,0,1,0,0,0,1,0,0,0,Allergy-like Pattern
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,0,0,1,0,1,1,1,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,0,0,1,0,1,0,1,0,1,0,0,0,0,1,Migraine-like Pattern
+0,1,1,1,1,0,1,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,1,0,0,0,1,0,1,0,0,0,1,0,0,0,0,0,Flu-like Illness
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,1,0,0,0,1,1,1,0,0,0,1,0,0,0,0,0,Flu-like Illness
+1,0,1,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,1,1,1,0,0,0,0,0,1,1,1,1,0,0,0,Allergy-like Pattern
+1,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,0,0,1,0,1,1,0,0,1,0,0,1,0,1,Migraine-like Pattern
+1,0,0,0,1,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,1,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,1,0,0,Stomach Infection-like Pattern
+0,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,Allergy-like Pattern
+0,0,0,1,0,0,0,0,1,0,0,0,0,1,0,0,0,Allergy-like Pattern
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,Urinary Symptom Pattern
+1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,Allergy-like Pattern
+1,0,0,1,0,0,1,0,0,0,0,1,1,1,1,0,0,Allergy-like Pattern
+0,1,0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,1,1,0,0,1,0,0,0,0,0,1,1,0,1,1,0,Urinary Symptom Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,0,1,0,0,0,0,1,1,1,0,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,1,1,1,1,0,0,1,0,0,1,0,0,1,0,0,0,Common Cold
+0,0,0,1,1,0,0,0,1,0,0,0,1,0,1,0,1,Allergy-like Pattern
+0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,0,0,0,1,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,Migraine-like Pattern
+0,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,0,0,1,0,0,0,0,1,1,0,0,1,0,0,0,0,Allergy-like Pattern
+1,1,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,1,1,1,1,0,0,1,1,0,0,1,0,1,0,0,0,Common Cold
+0,1,1,1,1,0,0,1,1,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,0,1,0,1,1,0,1,1,0,0,0,0,0,1,0,1,Migraine-like Pattern
+1,0,0,0,0,0,0,1,0,0,0,1,0,0,0,1,0,Urinary Symptom Pattern
+0,0,0,0,1,0,0,0,0,0,0,1,1,0,0,0,0,Allergy-like Pattern
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,0,0,0,0,0,1,0,0,0,0,0,0,1,1,1,0,Urinary Symptom Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,Urinary Symptom Pattern
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,1,0,0,0,1,1,1,0,0,1,0,0,0,0,0,0,Flu-like Illness
+1,1,0,0,1,0,0,1,0,0,0,0,0,1,0,0,0,Flu-like Illness
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,1,1,0,Common Cold
+1,0,0,0,0,0,0,1,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,0,0,0,0,0,1,0,1,1,1,1,0,1,0,0,0,Stomach Infection-like Pattern
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,1,0,1,0,0,0,0,0,0,1,1,0,1,0,Allergy-like Pattern
+0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,Urinary Symptom Pattern
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,1,Allergy-like Pattern
+0,0,0,0,1,0,0,1,1,0,0,1,0,0,0,0,1,Migraine-like Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,1,0,0,1,0,1,1,0,0,0,1,0,0,0,0,0,Flu-like Illness
+1,0,1,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,1,1,1,1,0,0,0,0,0,1,0,0,0,0,0,0,Common Cold
+1,1,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,1,0,0,0,1,1,0,0,1,0,0,0,0,1,Migraine-like Pattern
+1,0,0,0,0,1,1,1,0,1,0,0,0,0,0,0,0,Flu-like Illness
+1,0,1,0,0,0,0,0,0,0,0,1,1,0,1,0,0,Urinary Symptom Pattern
+0,1,0,1,1,0,0,0,1,0,0,1,1,1,0,0,0,Allergy-like Pattern
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,1,0,0,0,0,1,1,1,1,0,0,1,0,0,Stomach Infection-like Pattern
+1,0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,1,0,0,0,0,1,1,0,0,1,1,0,0,0,0,0,Flu-like Illness
+1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,1,0,0,Allergy-like Pattern
+1,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,1,0,Urinary Symptom Pattern
+1,0,0,1,1,0,0,0,1,1,0,1,1,1,0,1,0,Allergy-like Pattern
+1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,1,0,Urinary Symptom Pattern
+0,1,1,0,0,1,0,1,1,0,0,0,0,0,1,0,1,Migraine-like Pattern
+0,1,1,1,0,0,0,1,0,1,0,0,0,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,Allergy-like Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,1,Migraine-like Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,1,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,1,0,0,0,1,1,0,0,0,0,1,0,0,0,0,0,Flu-like Illness
+0,1,1,0,1,0,0,1,0,0,0,0,1,0,1,0,0,Common Cold
+1,1,0,0,0,1,1,1,0,0,0,1,0,1,0,0,0,Flu-like Illness
+1,1,1,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,1,0,1,0,0,1,1,0,0,0,0,0,0,0,0,Common Cold
+1,0,0,1,0,0,0,0,0,0,0,0,0,0,1,1,1,Urinary Symptom Pattern
+0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,1,Allergy-like Pattern
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,1,1,0,1,1,1,0,0,1,0,0,0,0,1,0,1,Flu-like Illness
+0,1,0,0,0,1,1,1,0,0,0,1,0,0,0,0,0,Flu-like Illness
+0,0,0,0,0,1,0,1,0,0,1,1,0,0,0,0,0,Migraine-like Pattern
+1,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,1,0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,1,1,1,1,1,0,1,0,1,0,0,0,1,0,0,0,Common Cold
+1,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,1,0,0,0,0,0,0,0,0,1,1,0,Urinary Symptom Pattern
+0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,1,0,0,0,1,1,1,0,0,0,1,0,0,1,0,0,Flu-like Illness
+1,1,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,Urinary Symptom Pattern
+0,1,1,1,1,0,0,1,0,0,0,0,1,0,0,0,0,Common Cold
+1,0,0,0,1,0,0,0,0,0,0,1,1,0,0,0,0,Allergy-like Pattern
+0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,1,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,Flu-like Illness
+0,1,0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,0,1,0,0,0,0,1,0,0,0,1,0,1,0,0,0,Urinary Symptom Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,1,0,1,1,0,Urinary Symptom Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,1,0,1,1,0,0,0,0,0,0,0,1,1,0,1,0,Allergy-like Pattern
+0,1,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,0,0,1,0,1,0,0,0,0,0,Common Cold
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,Urinary Symptom Pattern
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,0,0,0,0,1,1,1,0,0,1,1,0,Urinary Symptom Pattern
+1,1,0,1,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,0,0,1,0,1,1,1,0,0,0,1,0,0,1,Migraine-like Pattern
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,0,1,1,0,1,1,0,0,1,0,0,0,0,1,Migraine-like Pattern
+1,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,1,0,1,1,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,1,Flu-like Illness
+1,0,0,0,0,1,0,0,1,1,1,1,0,1,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,Urinary Symptom Pattern
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,1,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,0,0,1,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,0,1,1,0,1,1,0,0,0,0,0,0,0,0,Migraine-like Pattern
+1,1,0,0,0,0,1,1,0,0,1,0,0,0,0,0,0,Flu-like Illness
+1,1,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0,Flu-like Illness
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,Urinary Symptom Pattern
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,1,0,1,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,1,0,0,0,0,0,0,1,0,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,Allergy-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,Allergy-like Pattern
+0,1,1,1,1,0,0,1,0,1,0,0,0,0,0,0,0,Common Cold
+0,0,0,0,1,0,0,0,0,0,0,1,1,0,0,0,0,Allergy-like Pattern
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,1,0,1,1,0,0,1,0,0,0,1,0,0,1,0,0,Common Cold
+0,1,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,Common Cold
+0,1,1,1,1,0,0,0,0,0,0,0,0,1,0,0,0,Allergy-like Pattern
+0,0,1,1,1,0,0,1,0,1,0,0,0,0,0,0,0,Common Cold
+1,0,0,0,1,0,1,1,0,0,0,0,1,0,0,0,0,Flu-like Illness
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,0,1,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,0,0,1,1,1,1,1,0,0,1,1,0,Stomach Infection-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,0,0,0,0,0,0,0,1,1,1,0,0,0,0,1,0,Stomach Infection-like Pattern
+0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,1,0,0,0,0,1,1,0,0,0,0,1,0,0,0,0,Flu-like Illness
+0,1,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,Common Cold
+1,0,0,0,0,0,1,0,1,1,1,1,0,1,0,0,0,Stomach Infection-like Pattern
+0,1,0,0,0,0,0,0,0,0,0,0,1,1,0,1,0,Allergy-like Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,1,1,1,0,0,0,0,0,0,0,0,1,0,0,0,Allergy-like Pattern
+1,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,1,0,0,1,0,0,1,0,0,0,0,0,1,0,0,0,Common Cold
+0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,1,1,0,0,0,0,0,0,1,1,1,0,0,0,Allergy-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,Allergy-like Pattern
+1,0,0,0,0,0,0,1,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,Urinary Symptom Pattern
+1,0,0,0,1,0,0,0,0,0,0,1,0,0,1,0,0,Urinary Symptom Pattern
+1,1,0,1,0,0,0,0,0,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,1,0,0,1,1,0,1,1,1,0,0,0,0,0,0,0,Flu-like Illness
+1,1,0,0,0,0,0,0,1,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,Urinary Symptom Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,0,0,0,0,0,1,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,1,0,1,0,Urinary Symptom Pattern
+0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,1,1,1,1,0,0,1,0,0,1,0,0,0,0,0,0,Common Cold
+0,0,0,0,0,0,0,1,1,0,0,0,0,0,1,0,1,Migraine-like Pattern
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,Urinary Symptom Pattern
+0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,0,0,1,0,0,1,0,1,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,1,Urinary Symptom Pattern
+1,0,0,1,0,0,0,0,1,1,0,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1,0,Urinary Symptom Pattern
+0,1,0,1,1,1,0,1,0,0,0,1,1,0,1,0,0,Common Cold
+1,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,0,0,0,1,0,1,0,1,0,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,1,0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,1,0,0,0,0,0,0,1,0,1,1,0,0,0,Allergy-like Pattern
+0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,Allergy-like Pattern
+0,1,0,0,0,0,0,1,0,0,0,1,0,1,0,1,0,Urinary Symptom Pattern
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,0,1,0,0,0,0,0,1,1,1,1,1,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,1,0,1,0,1,1,0,0,0,0,0,0,0,0,Migraine-like Pattern
+0,1,1,1,1,0,1,1,0,0,0,0,0,0,1,0,0,Common Cold
+0,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,1,1,0,1,0,0,1,0,0,0,0,0,1,0,0,0,Common Cold
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,1,Allergy-like Pattern
+1,1,0,0,0,0,0,0,0,0,0,1,0,1,1,1,0,Urinary Symptom Pattern
+1,1,0,0,0,1,0,1,0,0,0,1,1,0,0,0,0,Flu-like Illness
+0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,1,Migraine-like Pattern
+1,0,0,0,0,0,0,0,1,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,0,1,0,0,0,0,0,1,0,0,1,0,0,1,0,0,Urinary Symptom Pattern
+0,0,1,1,1,0,0,1,0,0,0,0,0,1,0,0,0,Common Cold
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,1,0,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,0,0,0,0,1,1,1,0,0,0,0,0,1,0,0,0,Flu-like Illness
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,1,0,0,0,1,1,0,0,1,0,0,0,0,1,Migraine-like Pattern
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,0,0,0,0,0,0,1,1,1,0,1,0,0,0,Stomach Infection-like Pattern
+0,0,0,0,0,0,0,0,1,1,1,0,1,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,Urinary Symptom Pattern
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,0,0,1,1,1,1,0,0,1,0,0,0,0,1,Migraine-like Pattern
+0,1,0,0,0,1,1,1,0,0,1,0,0,0,0,0,0,Flu-like Illness
+0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,1,1,1,0,1,0,1,0,1,0,0,0,0,0,0,1,Common Cold
+1,0,1,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,0,0,0,0,0,1,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,1,1,1,0,Urinary Symptom Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,1,Allergy-like Pattern
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,1,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,1,0,0,1,0,0,0,0,0,0,Common Cold
+1,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,Stomach Infection-like Pattern
+1,1,0,0,0,1,0,0,0,0,0,0,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,0,1,0,0,0,1,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,1,1,0,0,1,0,1,0,0,0,0,0,1,0,0,0,Flu-like Illness
+0,0,0,1,1,0,0,0,1,0,0,1,1,1,0,0,0,Allergy-like Pattern
+0,1,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,Flu-like Illness
+1,1,0,0,0,1,1,1,0,0,0,0,0,1,0,0,1,Flu-like Illness
+1,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,Urinary Symptom Pattern
+0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,1,1,1,1,0,0,0,0,0,0,0,0,0,0,1,0,Common Cold
+1,0,1,0,1,0,1,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,0,0,0,0,1,1,0,0,1,0,0,1,0,0,Urinary Symptom Pattern
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,1,0,Flu-like Illness
+1,1,0,0,0,1,1,1,0,1,0,0,0,0,0,0,0,Flu-like Illness
+1,0,0,1,0,0,0,0,0,0,0,0,1,0,1,0,0,Urinary Symptom Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,1,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,1,Allergy-like Pattern
+1,0,0,0,0,0,0,0,1,1,1,0,0,1,0,0,0,Stomach Infection-like Pattern
+1,1,0,1,0,1,0,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,1,0,1,0,1,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,0,1,0,1,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,1,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,1,0,1,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,0,1,0,0,1,1,1,0,0,0,1,0,Stomach Infection-like Pattern
+1,0,0,0,1,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,0,1,1,0,1,1,1,0,0,0,0,0,0,1,Migraine-like Pattern
+0,1,0,1,1,0,0,1,0,0,1,0,0,0,0,0,0,Common Cold
+0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,1,1,0,0,0,0,0,0,1,1,0,1,1,0,Urinary Symptom Pattern
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,0,0,0,0,0,0,0,1,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,0,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,1,0,Urinary Symptom Pattern
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,Flu-like Illness
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,Urinary Symptom Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,1,0,Allergy-like Pattern
+0,0,0,1,0,0,0,0,0,0,0,1,1,1,0,0,0,Allergy-like Pattern
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,1,1,1,1,1,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,0,0,1,0,0,1,0,0,0,0,0,1,0,1,Migraine-like Pattern
+1,0,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,Flu-like Illness
+0,0,0,0,0,0,0,0,1,0,0,1,1,0,1,0,0,Urinary Symptom Pattern
+0,0,1,0,0,1,0,1,1,0,0,0,0,1,0,0,1,Migraine-like Pattern
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,0,0,1,0,0,0,0,1,0,1,1,0,1,0,0,0,Stomach Infection-like Pattern
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,0,0,1,0,1,0,0,0,0,1,1,0,0,0,1,0,Urinary Symptom Pattern
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,1,0,Flu-like Illness
+1,1,0,0,0,0,1,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,1,0,1,1,0,0,0,0,0,1,0,1,Migraine-like Pattern
+0,1,0,0,0,0,1,1,0,0,1,0,0,0,0,0,0,Flu-like Illness
+0,0,0,0,0,1,0,1,1,1,0,0,0,0,0,0,1,Migraine-like Pattern
+0,1,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,Allergy-like Pattern
+0,0,1,0,0,0,0,0,1,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,1,0,0,0,1,1,1,0,0,1,0,0,0,0,0,0,Flu-like Illness
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,1,Flu-like Illness
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,1,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,1,1,0,0,0,1,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,1,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,Allergy-like Pattern
+0,1,1,0,0,1,1,1,0,0,0,0,0,0,0,1,0,Flu-like Illness
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,Urinary Symptom Pattern
+1,0,0,0,0,1,0,0,0,0,0,1,0,1,1,1,0,Urinary Symptom Pattern
+0,0,0,1,1,0,0,0,1,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,1,1,1,0,0,0,0,0,0,0,1,1,0,0,1,Allergy-like Pattern
+1,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,0,0,0,0,1,1,1,1,1,1,0,0,0,0,Stomach Infection-like Pattern
+0,1,0,0,0,1,1,1,0,0,0,0,1,0,0,0,0,Flu-like Illness
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,Urinary Symptom Pattern
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,Migraine-like Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,0,0,1,1,1,0,1,1,0,0,0,0,0,0,1,1,Migraine-like Pattern
+1,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,1,0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,0,0,1,0,1,0,1,1,0,1,1,0,0,0,0,1,Migraine-like Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,Urinary Symptom Pattern
+0,1,1,1,0,0,0,1,0,0,0,0,0,0,0,1,0,Common Cold
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,1,0,0,Allergy-like Pattern
+0,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,Migraine-like Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,0,Urinary Symptom Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,1,0,1,0,Urinary Symptom Pattern
+1,0,0,0,1,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,1,0,0,0,0,0,0,1,0,1,1,0,0,0,Allergy-like Pattern
+1,0,0,0,0,0,0,0,1,1,1,0,1,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,Stomach Infection-like Pattern
+0,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,0,0,1,0,1,1,1,0,0,0,0,0,0,1,Migraine-like Pattern
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,Migraine-like Pattern
+0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,Migraine-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,0,0,1,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,1,0,0,Allergy-like Pattern
+1,0,0,0,0,0,0,0,1,1,0,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,0,1,0,1,1,0,0,0,1,0,0,0,Stomach Infection-like Pattern
+0,0,0,1,1,0,0,0,0,1,0,0,1,1,0,0,0,Allergy-like Pattern
+1,0,0,0,1,0,0,0,1,1,1,1,1,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,Urinary Symptom Pattern
+1,1,0,0,0,1,1,1,1,1,0,0,0,0,0,1,0,Flu-like Illness
+0,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,1,Common Cold
+1,0,0,0,0,1,0,0,1,1,1,1,1,0,0,0,0,Stomach Infection-like Pattern
+0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,Urinary Symptom Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,1,0,1,0,1,1,0,0,0,0,1,0,0,1,Migraine-like Pattern
+1,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,0,0,0,0,0,0,1,1,1,0,0,0,0,1,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,0,0,0,0,1,1,1,0,0,1,0,0,Stomach Infection-like Pattern
+0,0,0,0,0,1,0,1,1,0,0,1,0,0,0,0,1,Migraine-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,0,0,1,1,1,0,0,0,0,0,0,1,0,0,0,0,Allergy-like Pattern
+0,1,1,1,0,0,0,1,0,0,0,1,1,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,1,0,0,1,0,0,0,0,0,0,Common Cold
+1,0,1,0,0,0,0,0,0,0,0,1,1,1,1,1,0,Urinary Symptom Pattern
+1,0,0,0,1,0,0,0,1,1,0,0,1,0,0,1,0,Stomach Infection-like Pattern
+0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,Flu-like Illness
+0,0,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,0,0,0,0,1,0,0,0,1,0,1,1,1,0,Urinary Symptom Pattern
+1,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,1,1,1,0,1,0,0,0,0,1,0,0,0,0,Allergy-like Pattern
+1,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,1,0,Allergy-like Pattern
+0,0,0,0,0,0,0,1,1,0,0,0,0,1,0,1,1,Migraine-like Pattern
+0,0,0,0,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,1,1,1,0,0,0,0,0,0,1,1,1,0,0,Allergy-like Pattern
+0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,1,0,Common Cold
+0,1,1,0,1,0,0,1,0,0,0,0,0,0,1,0,0,Common Cold
+0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,0,0,Allergy-like Pattern
+0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,0,0,1,1,0,0,0,0,0,0,1,1,0,0,1,0,Urinary Symptom Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,0,0,1,0,0,1,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,1,Urinary Symptom Pattern
+0,1,1,1,1,0,0,1,0,0,0,0,1,0,0,0,0,Common Cold
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,0,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,0,1,0,0,1,1,1,0,0,0,0,1,0,0,0,0,Flu-like Illness
+1,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,1,Stomach Infection-like Pattern
+1,1,0,0,1,0,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,0,0,0,0,0,0,0,0,1,1,0,1,1,0,Urinary Symptom Pattern
+1,0,0,0,0,0,0,0,1,0,1,1,0,1,0,0,0,Stomach Infection-like Pattern
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,0,0,0,0,1,0,1,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,Flu-like Illness
+1,0,1,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,0,0,0,0,0,0,0,1,1,0,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,1,1,0,Flu-like Illness
+0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,1,0,0,0,0,1,1,1,0,0,0,0,1,0,0,0,Flu-like Illness
+1,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,1,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,Allergy-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,0,1,0,1,1,0,1,1,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,1,1,1,1,0,0,0,0,0,0,0,1,0,0,0,0,Common Cold
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,1,1,1,0,0,1,0,0,0,0,0,1,0,0,0,Allergy-like Pattern
+0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,Migraine-like Pattern
+0,0,0,0,0,0,1,0,1,0,1,0,0,0,0,0,1,Migraine-like Pattern
+0,1,0,0,0,1,0,1,0,0,0,0,0,0,1,1,0,Urinary Symptom Pattern
+1,0,0,0,0,0,0,0,0,0,0,1,0,1,0,1,0,Urinary Symptom Pattern
+1,1,0,1,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,1,1,1,0,0,1,0,0,0,1,0,0,0,0,1,Common Cold
+0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,1,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,Urinary Symptom Pattern
+0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,1,Stomach Infection-like Pattern
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,1,0,0,1,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Common Cold
+0,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,0,0,0,0,1,0,1,1,1,0,1,0,0,0,0,1,Migraine-like Pattern
+0,0,0,0,0,1,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,1,0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,0,0,1,1,0,1,1,0,0,0,0,0,0,0,1,Migraine-like Pattern
+1,0,0,0,1,0,0,0,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,0,0,1,0,1,1,0,0,1,0,0,0,0,1,Migraine-like Pattern
+1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Urinary Symptom Pattern
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,1,0,0,1,0,0,1,0,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,1,0,0,0,0,0,1,0,1,0,0,0,0,0,1,Migraine-like Pattern
+0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,Allergy-like Pattern
+0,0,0,0,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+1,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,Flu-like Illness
+0,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+0,0,1,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,0,0,0,0,1,0,0,0,0,0,1,0,0,1,0,0,Urinary Symptom Pattern
+0,0,0,1,0,0,0,0,0,0,0,0,1,1,0,0,0,Allergy-like Pattern
+1,1,0,0,0,0,0,0,1,1,1,1,0,0,1,0,0,Stomach Infection-like Pattern
+1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,Flu-like Illness
+1,0,0,0,0,0,0,0,1,1,0,1,0,0,0,0,0,Stomach Infection-like Pattern
+0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Common Cold
+1,0,1,0,0,0,0,0,1,1,1,0,0,1,0,0,0,Stomach Infection-like Pattern
+0,1,1,1,1,1,0,1,0,0,0,1,0,0,0,0,0,Common Cold
+1,1,0,0,0,1,1,1,0,1,0,0,0,0,1,0,0,Flu-like Illness
+0,0,1,1,1,0,0,0,0,0,0,0,0,1,0,0,0,Allergy-like Pattern
+0,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,Common Cold
+1,0,0,0,0,0,0,0,1,0,0,1,0,0,1,1,0,Urinary Symptom Pattern
+0,0,0,0,0,0,0,1,1,1,0,1,0,0,0,0,0,Stomach Infection-like Pattern
