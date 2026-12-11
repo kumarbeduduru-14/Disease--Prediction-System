@@ -104,17 +104,3 @@ If `python` is not recognized on Windows, try `py` in place of `python`.
 
 **Limitation:** The data is synthetic, the labels are simplified, and the model is not medically validated. It cannot diagnose a person.
 
-## GitHub upload
-
-Create a new public or private repository on GitHub. Upload the extracted project files (or use Git commands):
-
-```bash
-git init
-git add .
-git commit -m "Add AIML disease prediction mini project"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-git push -u origin main
-```
-
-Replace the URL with your own GitHub repository URL.
